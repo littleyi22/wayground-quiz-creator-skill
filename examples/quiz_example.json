@@ -1,0 +1,30 @@
+{
+  "title": "台灣地理與自然知識大挑戰",
+  "description": "WayGround (Quizizz) 經典多選測驗題範例",
+  "questions": [
+    {
+      "question": "台灣最高的山峰是哪一座山？",
+      "answers": ["玉山", "雪山", "南湖大山", "合歡山"],
+      "correct": 0,
+      "type": "quiz",
+      "time_limit": 30,
+      "image_search": "Yushan Taiwan mountain"
+    },
+    {
+      "question": "台灣最大天然湖泊日月潭位於哪一個縣市？",
+      "answers": ["台中市", "南投縣", "彰化縣", "雲林縣"],
+      "correct": 1,
+      "type": "quiz",
+      "time_limit": 30,
+      "image_search": "Sun Moon Lake Taiwan"
+    },
+    {
+      "question": "哪一條緯線穿過台灣中南部？",
+      "answers": ["赤道", "北回歸線", "南回歸線", "本初子午線"],
+      "correct": 1,
+      "type": "quiz",
+      "time_limit": 20,
+      "image_search": "Tropic of Cancer"
+    }
+  ]
+}

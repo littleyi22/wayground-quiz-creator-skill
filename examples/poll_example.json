@@ -1,0 +1,11 @@
+{
+  "title": "課堂測驗時間投票",
+  "description": "WayGround Poll 題型測試",
+  "questions": [
+    {
+      "question": "你希望未來的課堂測驗時間長短？",
+      "answers": ["10 分鐘以內", "15 至 20 分鐘", "30 分鐘以上"],
+      "type": "poll"
+    }
+  ]
+}

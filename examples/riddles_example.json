@@ -1,0 +1,22 @@
+{
+  "title": "元宵節猜燈謎大挑戰",
+  "description": "WayGround (Quizizz) 簡答填空題與燈謎範例",
+  "questions": [
+    {
+      "question": "麻屋子，紅帳子，裡面住個白胖子。（打一植物果實）",
+      "answers": ["花生", "落花生"],
+      "correct": 0,
+      "type": "fill_in_the_blank",
+      "time_limit": 45,
+      "image_search": "Peanut fruit"
+    },
+    {
+      "question": "身穿綠衣裳，肚子紅徜徉，生的籽兒多，甜水裡面養。（打一水果）",
+      "answers": ["西瓜"],
+      "correct": 0,
+      "type": "fill_in_the_blank",
+      "time_limit": 45,
+      "image_search": "Watermelon"
+    }
+  ]
+}

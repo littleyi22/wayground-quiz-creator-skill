@@ -1,0 +1,28 @@
+{
+  "title": "WayGround 進階與多題型綜合範例",
+  "description": "涵蓋複選題 (Checkbox)、投票 (Poll)、開放簡答 (Open-Ended) 與經典單選題",
+  "questions": [
+    {
+      "question": "下列哪些屬於台灣的「直轄市」（六都）？（可多選）",
+      "answers": ["臺北市", "新北市", "新竹市", "高雄市"],
+      "correct": [0, 1, 3],
+      "type": "checkbox",
+      "time_limit": 45,
+      "image_search": "Taiwan city skylines"
+    },
+    {
+      "question": "請分享你平時最喜歡使用的線上互動學習平台？",
+      "answers": [],
+      "type": "open_ended",
+      "time_limit": 60,
+      "image_search": "Online learning classroom"
+    },
+    {
+      "question": "你希望未來的課堂測驗時間長短？",
+      "answers": ["10 分鐘以內", "15-20 分鐘", "30 分鐘以上"],
+      "type": "poll",
+      "time_limit": 30,
+      "image_search": "Voting survey choices"
+    }
+  ]
+}

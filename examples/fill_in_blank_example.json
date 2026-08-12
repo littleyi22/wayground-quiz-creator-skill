@@ -1,0 +1,13 @@
+{
+  "title": "台灣地理填空測驗",
+  "description": "WayGround 填空題自動化測試",
+  "questions": [
+    {
+      "question": "台灣最高的山峰是______。",
+      "answers": ["玉山"],
+      "correct": 0,
+      "type": "fill_in_the_blank",
+      "time_limit": 60
+    }
+  ]
+}

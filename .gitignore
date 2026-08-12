@@ -1,0 +1,18 @@
+# Local authentication and browser state
+.wayground/
+state.json
+chrome-login.json
+
+# Local-only generated files
+debug/
+temp/
+output/
+__pycache__/
+*.py[cod]
+*.log
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

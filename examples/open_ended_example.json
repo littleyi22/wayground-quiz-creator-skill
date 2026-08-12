@@ -1,0 +1,11 @@
+{
+  "title": "線上學習平台開放回答",
+  "description": "WayGround Open Ended 題型測試",
+  "questions": [
+    {
+      "question": "請分享你最喜歡使用的線上互動學習平台，以及原因。",
+      "answers": [],
+      "type": "open_ended"
+    }
+  ]
+}
